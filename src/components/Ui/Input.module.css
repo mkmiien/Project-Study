@@ -1,0 +1,25 @@
+.TextInputRoot,
+.TextInputInput {
+    color: var(--mantine-color-black-8);
+    border-radius: 20px;
+    width: 100%;
+    /* padding: 0; */
+
+    @media (max-width: $mantine-breakpoint-xs) {
+        max-width: 358px;
+    }
+
+    @media (min-width: $mantine-breakpoint-sm) {
+        max-width: 400px;
+        min-width: 400px;
+    }
+
+    @media (min-width: $mantine-breakpoint-xl) {
+        max-width: 500px;
+        min-width: 500px;
+    }
+
+    @media (min-width: $mantine-breakpoint-xxl) {
+        max-width: 500px;
+    }
+}

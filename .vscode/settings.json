@@ -1,0 +1,31 @@
+{
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit",
+    "source.sortMembers": "explicit"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "cssVariables.lookupFiles": [
+    "**/*.css",
+    "**/*.scss",
+    "**/*.sass",
+    "**/*.less",
+    "node_modules/@mantine/core/styles.css"
+  ],
+  "cSpell.words": [
+    "apisus",
+    "gsap",
+    "lefthook",
+    "lingui",
+    "mantine",
+    "tabler",
+    "turbopack"
+  ],
+  "i18n-ally.localesPaths": [
+    "src/i18n",
+    "src/locales"
+  ]
+}

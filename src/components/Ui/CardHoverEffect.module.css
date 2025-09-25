@@ -1,0 +1,10 @@
+.icon {
+    border: 10px solid var(--mantine-color-white-10);
+    border-radius: 50%;
+    background-color: var(--mantine-color-black-2);
+    background-image: url('/assets/item-grid.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: inset 6px 8px 8px 2px alpha(#fff, 0.1);
+}

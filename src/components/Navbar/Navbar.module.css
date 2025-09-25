@@ -1,0 +1,17 @@
+.item {
+  border: 1px solid transparent;
+  color: var(--mantine-color-white-0);
+
+  &[data-active="true"] {
+    border-radius: 84px;
+    color: var(--mantine-color-white-0);
+    border-color: var(--mantine-color-black-3);
+    background-color: var(--mantine-color-black-3);
+  }
+}
+
+.buttonContact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

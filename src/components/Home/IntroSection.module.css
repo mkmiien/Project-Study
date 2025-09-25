@@ -1,0 +1,74 @@
+.Homecontainer {
+    height: 100%;
+    width: 100%;
+
+    @media (max-width: $mantine-breakpoint-xs) {
+        background-image: url('/assets/HomeMobile.png');
+        background-size: cover;
+        background-position: top;
+        background-repeat: no-repeat;
+    }
+
+    @media (width: $mantine-breakpoint-sm) {
+        max-width: rem(768px);
+        max-height: rem(750px);
+        background-image: url('/assets/BgHomeTablet.png');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        position: relative;
+
+    }
+
+    @media (min-width: $mantine-breakpoint-md) {
+        background-image: url('/assets/BgHome.png');
+        background-size: cover;
+        background-position: left;
+        background-repeat: no-repeat;
+    }
+}
+
+.HomeFlex {
+    @media (width: $mantine-breakpoint-sm) {
+        position: absolute;
+        top: 430px;
+    }
+}
+
+.HomeBox {
+    @media (max-width: $mantine-breakpoint-xs) {
+        gap: 12px;
+    }
+
+    @media (min-width: $mantine-breakpoint-sm) {
+        gap: 20px;
+    }
+
+}
+
+.HomeStackRoot {
+    height: 100%;
+    width: 100%;
+
+    @media (max-width: $mantine-breakpoint-xs) {
+        gap: 50px;
+    }
+
+    @media (min-width: $mantine-breakpoint-sm) {
+        gap: 20px;
+    }
+
+    @media (min-width: $mantine-breakpoint-xl) {
+        gap: 60px;
+    }
+}
+
+.HomeFlexRoot {
+    @media (max-width: $mantine-breakpoint-xs) {
+        gap: 20px;
+    }
+
+    @media (min-width: $mantine-breakpoint-sm) {
+        gap: 20px;
+    }
+}

@@ -1,0 +1,9 @@
+.header {
+  background: #0F0F0F33;
+  backdrop-filter: blur(12px);
+  --app-shell-border-color: var(--mantine-color-black-3);
+}
+
+.body {
+  background-color: var(--mantine-color-black-1);
+}
