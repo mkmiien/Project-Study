@@ -28,7 +28,7 @@ export const IntroSection: React.FC = () => {
             style={{ zIndex: 1, padding: '20px 10px' }}
             bg={{ base: 'black.0', md: 'none' }}
           >
-            <Text
+            {/* <Text
               lh={1.2}
               fw={600}
               c="white.0"
@@ -46,26 +46,59 @@ export const IntroSection: React.FC = () => {
               <Text span inherit c="white.9">
                 {i18n._(' Digital World Today')}
               </Text>
-            </Text>
+            </Text> */}
 
-            <ShinyText
-              text={
-                <Text
-                  fw={400}
-                  fz={{ base: 14, sm: 16, lg: 18 }}
-                  ta={{ base: 'center', sm: 'left' }}
-                >
-                  {i18n._(
-                    'At Apisus, we believe in the transformative power of digital solutions to unlock exceptional growth opportunities for your business. Our team of experts, with extensive experience in app design and DApp (decentralized application) development, is committed to delivering optimal solutions that help you not only maintain your position but also lead in an ever-evolving digital landscape.',
-                  )}
-                </Text>
-              }
-              disabled={false}
-              speed={3}
-              className="custom-class"
-            />
+            <Box
+              style={{
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                justifyContent: 'center',
+                textAlign: 'center',
+                padding: '120px 20px',
+              }}
+            >
+              <ShinyText
+                text={
+                  <Text
+                    fw={700}
+                    fz={{ base: 36, sm: 56, lg: 72 }}
+                    lh={1.1}
+                    className="fancy-title"
+                  >
+                    Awesome UI Dark <br />
+                    Template for <br />
+                    Webflow Agency
+                  </Text>
+                }
+                disabled={false}
+                speed={3}
+                className="custom-class"
+              />
 
-            <Flex
+              {/* Nút "Get in Touch" */}
+              <Button
+                mt={40}
+                fw={600}
+                c="white"
+                color="dark"
+                bg="#252432"
+                radius="md"                   // bo góc nhẹ
+                w={{ base: 140, md: 160 }}
+                h={{ base: 45, md: 55 }}
+                fz={{ base: 14, sm: 16 }}
+                style={{
+                  transition: 'all 0.3s ease',
+                }}
+                className="get-in-touch-btn"
+              >
+                {i18n._('Get in Touch')}
+              </Button>
+            </Box>
+
+
+
+            {/* <Flex
               direction="column"
               gap={20}
               align={{ base: 'center', sm: 'flex-start' }}
@@ -100,17 +133,17 @@ export const IntroSection: React.FC = () => {
                   {i18n._('Free Consultation')}
                 </Button>
               </Group>
-            </Flex>
+            </Flex> */}
           </Stack>
 
-          <Stack
+          {/* <Stack
             flex={{ base: 'auto', sm: '50%' }}
             align="center"
             bottom={{ base: '7%', md: 0 }}
             pos={{ base: 'absolute', sm: 'relative' }}
           >
             <ThreeShockwave />
-          </Stack>
+          </Stack> */}
         </Flex>
       </Container>
     </Box>

@@ -1,12 +1,12 @@
 .item {
   border: 1px solid transparent;
-  color: var(--mantine-color-white-0);
+  color: var(--mantinea-color-black-0);
 
   &[data-active="true"] {
     border-radius: 84px;
-    color: var(--mantine-color-white-0);
+    color: var(--mantinea-color-black-0);
     border-color: var(--mantine-color-black-3);
-    background-color: var(--mantine-color-black-3);
+    background-color: var(--mantinea-color-black-3);
   }
 }
 
@@ -14,4 +14,16 @@
   display: flex;
   align-items: center;
   justify-content: center;
+
 }
+
+/* Toàn bộ chữ trong Paper (GooeyNav) mặc định màu xám */
+.navbarPaper,
+.navbarPaper * {
+  color: #6b7280 !important;
+  /* Tailwind gray-500 */
+  fill: #6b7280 !important;
+  /* Nếu GooeyNav dùng SVG hoặc icon */
+}
+
+

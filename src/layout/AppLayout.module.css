@@ -1,9 +1,10 @@
 .header {
-  background: #0F0F0F33;
+  background: #d9d9d9;
   backdrop-filter: blur(12px);
-  --app-shell-border-color: var(--mantine-color-black-3);
+  --app-shell-border-color: var(--mantinea-color-pink-0);
+ 
 }
 
 .body {
-  background-color: var(--mantine-color-black-1);
+  background-color: var(--mantinea-color-white-0);
 }
